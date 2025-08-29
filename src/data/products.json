@@ -1,0 +1,24 @@
+[
+  {
+    "id": "6035a632-b4b0-4e09-8c72-e7b1191df552",
+    "title": "Zapatillas Urbanas",
+    "description": "Zapatillas deportivas color negro",
+    "code": "ZAP-101",
+    "price": 32000,
+    "status": true,
+    "stock": 20,
+    "category": "calzado",
+    "thumbnails": []
+  },
+  {
+    "id": "50f2a627-d3ba-4e83-a3f3-efcb24383bb9",
+    "title": "Zapatillas Urbanas",
+    "description": "Zapatillas deportivas color negro",
+    "code": "ZAP-101",
+    "price": 32000,
+    "status": true,
+    "stock": 20,
+    "category": "calzado",
+    "thumbnails": []
+  }
+]
